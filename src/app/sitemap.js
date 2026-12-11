@@ -12,8 +12,18 @@ const ROUTES = [
 
 const LANG_PREFIXES = {fr: '', en: '/en', 'zh-CN': '/cn'};
 
+// Pages publiées en français uniquement, donc sans alternates de langue
+const FR_ONLY_ROUTES = [{path: '/boutique-en-ligne/', priority: 0.9}];
+
 export default function sitemap() {
-	return ROUTES.flatMap(({path, priority}) =>
+	const frOnly = FR_ONLY_ROUTES.map(({path, priority}) => ({
+		url: `${BASE_URL}${path}`,
+		lastModified: new Date(),
+		changeFrequency: 'monthly',
+		priority,
+	}));
+
+	const translated = ROUTES.flatMap(({path, priority}) =>
 		Object.entries(LANG_PREFIXES).map(([hreflang, prefix]) => ({
 			url: `${BASE_URL}${prefix}${path}`,
 			lastModified: new Date(),
@@ -26,4 +36,6 @@ export default function sitemap() {
 			},
 		})),
 	);
+
+	return [...frOnly, ...translated];
 }

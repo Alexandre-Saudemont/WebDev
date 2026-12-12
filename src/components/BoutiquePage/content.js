@@ -14,7 +14,8 @@ export const hero = {
 	lead: 'Une boutique soignée, rapide et prête à encaisser, sans payer le prix du sur mesure. Vous choisissez un thème, j’y mets votre marque et vos produits, vous vendez.',
 	priceLine: `${PRICE.setup} à la mise en place, puis ${PRICE.monthly} / mois tout compris`,
 	primaryCta: 'Demander ma boutique',
-	secondaryCta: 'Voir les thèmes',
+	secondaryCta: 'Voir la démo',
+	demoUrl: 'https://essentiel.demo.as-webdev.com',
 	reassurance: ['Sans engagement de durée', 'Hébergement européen', 'Paiement par carte inclus'],
 };
 
@@ -28,6 +29,7 @@ export const themes = {
 			name: 'Essentiel',
 			forWho: 'Sobre et intemporel, il met les produits au premier plan. Convient à tout type de boutique.',
 			url: 'https://essentiel.demo.as-webdev.com',
+			live: true,
 		},
 		{
 			id: 'bazar',
@@ -48,7 +50,8 @@ export const themes = {
 			url: 'https://nature.demo.as-webdev.com',
 		},
 	],
-	note: 'Captures de boutiques de démonstration, avec le catalogue d’exemple.',
+	note: 'Captures de boutiques de démonstration, avec le catalogue d’exemple. Le thème Essentiel se visite en ligne.',
+	demoCta: 'Visiter la boutique de démonstration',
 };
 
 export const included = {

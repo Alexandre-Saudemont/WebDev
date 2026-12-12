@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Link from '@/components/LocaleLink';
 import BrowserFrame from '@/components/BrowserFrame/BrowserFrame';
 import PhoneFrame from '@/components/PhoneFrame/PhoneFrame';
-import {ArrowRight, BellRing, Check, CreditCard, Globe, Package, ShieldCheck, Smartphone} from 'lucide-react';
+import {ArrowRight, BellRing, Check, CreditCard, ExternalLink, Globe, Package, ShieldCheck, Smartphone} from 'lucide-react';
 import ThemeShowcase from './ThemeShowcase';
 import {comparison, faq, finalCta, hero, included, pricing, process, themes} from './content';
 import './BoutiquePage.css';
@@ -57,8 +57,15 @@ export default function BoutiquePage() {
 							{hero.primaryCta}
 							<ArrowRight size={18} aria-hidden='true' />
 						</Link>
-						<a href='#themes' className='be-btn-ghost'>
+						<a
+							href={hero.demoUrl}
+							target='_blank'
+							rel='noopener'
+							className='be-btn-ghost'
+							aria-label={`${hero.secondaryCta} (nouvel onglet)`}
+						>
 							{hero.secondaryCta}
+							<ExternalLink size={16} aria-hidden='true' />
 						</a>
 					</div>
 					<ul data-reveal className='be-reassurance'>
@@ -102,7 +109,7 @@ export default function BoutiquePage() {
 			<section id='themes' className='be-section'>
 				<SectionHead label={themes.label} title={themes.title} subtitle={themes.subtitle} />
 				<div data-reveal>
-					<ThemeShowcase items={themes.items} />
+					<ThemeShowcase items={themes.items} demoCta={themes.demoCta} />
 				</div>
 				<p className='be-note'>{themes.note}</p>
 			</section>

@@ -2,13 +2,14 @@
 
 import {useState} from 'react';
 import Image from 'next/image';
+import {ExternalLink} from 'lucide-react';
 import BrowserFrame from '@/components/BrowserFrame/BrowserFrame';
 import PhoneFrame from '@/components/PhoneFrame/PhoneFrame';
 
 /* Onglets accessibles (rôles ARIA tablist / tab / tabpanel) : le visiteur
-   compare les thèmes sans quitter la page, ce qui remplace une démo en
-   ligne tant que les boutiques de démonstration ne sont pas déployées. */
-export default function ThemeShowcase({items}) {
+   compare les thèmes sans quitter la page. Un thème marqué `live` a une
+   boutique de démonstration déployée : son onglet propose de la visiter. */
+export default function ThemeShowcase({items, demoCta}) {
 	const [activeId, setActiveId] = useState(items[0].id);
 	const active = items.find((item) => item.id === activeId) ?? items[0];
 
@@ -73,6 +74,14 @@ export default function ThemeShowcase({items}) {
 						</PhoneFrame>
 					</div>
 				</div>
+				{active.live && (
+					<p className='be-theme-demo'>
+						<a href={active.url} target='_blank' rel='noopener' aria-label={`${demoCta} ${active.name} (nouvel onglet)`}>
+							{demoCta} {active.name}
+							<ExternalLink size={15} aria-hidden='true' />
+						</a>
+					</p>
+				)}
 			</div>
 		</div>
 	);

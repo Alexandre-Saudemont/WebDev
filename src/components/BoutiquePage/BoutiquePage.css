@@ -46,6 +46,7 @@
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
+	gap: 8px;
 	padding: 17px 30px;
 	border: 1px solid rgba(255, 255, 255, 0.12);
 	background: rgba(255, 255, 255, 0.04);
@@ -82,6 +83,24 @@
 .be-plan-features svg {
 	color: var(--green);
 	flex-shrink: 0;
+}
+
+.be-theme-demo {
+	text-align: center;
+	margin: 28px 0 0;
+}
+
+.be-theme-demo a {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	color: var(--green);
+	font-weight: 600;
+	text-underline-offset: 4px;
+}
+
+.be-theme-demo a:hover {
+	text-decoration: underline;
 }
 
 /* Capture ordinateur avec un téléphone en surimpression, comme sur la page d'accueil */

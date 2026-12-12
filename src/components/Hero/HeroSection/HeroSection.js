@@ -30,7 +30,7 @@ export default function HeroSection() {
         </p>
 
         <div data-reveal className="hero-actions">
-          <Link href="/contact" className="btn-primary">
+          <Link href="/services" className="btn-primary">
             {t('homePage.hero.cta.primary')}
           </Link>
           <Link href="/projects" className="btn-secondary">

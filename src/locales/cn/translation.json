@@ -192,6 +192,12 @@
 		"pricingNote": "每个项目都是独特的——这些价格只是起点。最终报价在初次沟通后确定。· 免征增值税（法国税法第293 B条）。",
 		"popularLabel": "最受欢迎",
 		"popularShort": "热门",
+		"express": {
+			"label": "新服务",
+			"title": "想快速开设网店？",
+			"text": "Boutique Express：采用精美主题并融入您的品牌，一周内上线，起价 1 490 欧元，之后每月 69 欧元。",
+			"link": "了解 Boutique Express（法语页面）"
+		},
 		"items": [
 			{
 				"icon": "🌐",

@@ -3,8 +3,8 @@
 import Link from 'next/link';
 import {usePathname} from 'next/navigation';
 
-// Pages qui n'existent qu'en français (documents légaux, page perso)
-const FR_ONLY = ['/legal', '/profil'];
+// Pages qui n'existent qu'en français (documents légaux, page perso, offre Boutique Express)
+const FR_ONLY = ['/legal', '/profil', '/boutique-en-ligne'];
 
 export function useLang() {
 	const pathname = usePathname() || '/';

@@ -2,6 +2,7 @@
 
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
+import Link from '@/components/LocaleLink';
 import ServicesHeader from './ServicesHeader/ServicesHeader';
 import ServicesGrid from './ServicesGrid/ServicesGrid';
 import SupportSection from './SupportSection/SupportSection';
@@ -33,6 +34,18 @@ export default function ServicesPage() {
 
       <p data-reveal className="sv-payment-note">{t('services.paymentNote')}</p>
       <p data-reveal className="sv-pricing-note">{t('services.pricingNote')}</p>
+
+      {/* Entrée vers l'offre packagée, moins chère que l'e-commerce sur mesure */}
+      <aside data-reveal className="sv-express">
+        <div>
+          <span className="sv-express-label">{t('services.express.label')}</span>
+          <h2 className="sv-express-title">{t('services.express.title')}</h2>
+          <p className="sv-express-text">{t('services.express.text')}</p>
+        </div>
+        <Link href="/boutique-en-ligne" className="sv-express-link">
+          {t('services.express.link')} →
+        </Link>
+      </aside>
 
       <SupportSection />
 

@@ -192,6 +192,12 @@
 		"pricingNote": "Every project is unique — these prices are starting points. The final quote is established after an initial discussion. · VAT not applicable (art. 293 B CGI).",
 		"popularLabel": "Most popular",
 		"popularShort": "Popular",
+		"express": {
+			"label": "New",
+			"title": "Need an online shop fast?",
+			"text": "Boutique Express: a polished theme in your brand colours, ready in a week, from €1,490 then €69 per month.",
+			"link": "Discover Boutique Express (in French)"
+		},
 		"items": [
 			{
 				"icon": "🌐",

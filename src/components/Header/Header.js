@@ -111,6 +111,11 @@ function LanguageSelector({ lang, pathname }) {
     if (target !== 'fr' && (base.startsWith('/legal') || base.startsWith('/profil'))) {
       base = '/';
     }
+    // La page de vente Boutique Express n'existe qu'en français : on renvoie
+    // vers la page Services, qui présente l'offre dans la langue choisie
+    if (target !== 'fr' && base.startsWith('/boutique-en-ligne')) {
+      base = '/services';
+    }
     return localePath(target, base);
   };
 

@@ -1,6 +1,6 @@
-export const dynamic = 'force-static';
+import {SITE_URL as BASE_URL} from '@/lib/site';
 
-const BASE_URL = 'https://as-webdev.com';
+export const dynamic = 'force-static';
 
 const ROUTES = [
 	{path: '/', priority: 1},

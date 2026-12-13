@@ -1,16 +1,18 @@
+import {SITE_URL} from '@/lib/site';
+
 // Données structurées schema.org : indiquent explicitement à Google
 // qu'AS-WebDev est une entreprise de services basée à Reims.
 // Condition d'éligibilité aux résultats locaux (bloc carte).
 const localBusinessJsonLd = {
 	'@context': 'https://schema.org',
 	'@type': 'ProfessionalService',
-	'@id': 'https://as-webdev.com/#business',
+	'@id': `${SITE_URL}/#business`,
 	name: 'AS-WebDev',
 	description:
 		'Développeur web freelance à Reims : création de sites vitrines, e-commerce et applications web sur mesure.',
-	url: 'https://as-webdev.com',
+	url: SITE_URL,
 	email: 'contact@as-webdev.com',
-	image: 'https://as-webdev.com/img/og.png',
+	image: `${SITE_URL}/img/og.png`,
 	priceRange: '€€',
 	founder: {
 		'@type': 'Person',

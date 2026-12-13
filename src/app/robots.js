@@ -1,3 +1,5 @@
+import {SITE_URL} from '@/lib/site';
+
 export const dynamic = 'force-static';
 
 export default function robots() {
@@ -7,6 +9,6 @@ export default function robots() {
 			allow: '/',
 			disallow: ['/profil/', '/legal/'],
 		},
-		sitemap: 'https://as-webdev.com/sitemap.xml',
+		sitemap: `${SITE_URL}/sitemap.xml`,
 	};
 }

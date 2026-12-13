@@ -3,9 +3,15 @@
    d'une offre qui n'est pas encore testée sur ces marchés. Les déplacer
    dans translation.json le jour où la page est traduite. */
 
+// Montants en euros : les libellés affichés et les données structurées
+// (schema.org) en dérivent, pour ne jamais se contredire
+export const PRICE_EUR = {setup: 1490, monthly: 69};
+
+const formatEur = (amount) => `${String(amount).replace(/\B(?=(\d{3})+(?!\d))/g, ' ')} €`;
+
 export const PRICE = {
-	setup: '1 490 €',
-	monthly: '69 €',
+	setup: formatEur(PRICE_EUR.setup),
+	monthly: formatEur(PRICE_EUR.monthly),
 };
 
 export const hero = {

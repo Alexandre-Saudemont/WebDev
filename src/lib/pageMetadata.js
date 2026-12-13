@@ -1,4 +1,4 @@
-const BASE_URL = 'https://as-webdev.com';
+import {SITE_URL as BASE_URL} from '@/lib/site';
 
 const OG_LOCALES = {fr: 'fr_FR', en: 'en_US', cn: 'zh_CN'};
 
@@ -107,18 +107,38 @@ function alternates(lang, page) {
 	};
 }
 
+const OG_IMAGE = {url: '/img/og.png', width: 1200, height: 630, alt: 'AS-WebDev — Alexandre Saudemont'};
+
+// Aperçu de partage (LinkedIn, WhatsApp, X…). Next.js ne fusionne pas
+// openGraph et twitter entre layout et page : une page qui définit les siens
+// doit les fournir en entier, image comprise, sinon l'aperçu la perd.
+export function shareMetadata({title, description, url, lang}) {
+	return {
+		openGraph: {
+			type: 'website',
+			siteName: 'AS-WebDev',
+			locale: OG_LOCALES[lang],
+			url,
+			title,
+			description,
+			images: [OG_IMAGE],
+		},
+		twitter: {
+			card: 'summary_large_image',
+			title,
+			description,
+			images: [OG_IMAGE.url],
+		},
+	};
+}
+
 export function pageMetadata(lang, page) {
 	const {title, description} = CONTENT[lang][page];
 	return {
 		title,
 		description,
 		alternates: alternates(lang, page),
-		openGraph: {
-			title,
-			description,
-			url: langPath(lang, page),
-			locale: OG_LOCALES[lang],
-		},
+		...shareMetadata({title: `${title} — AS-WebDev`, description, url: langPath(lang, page), lang}),
 	};
 }
 
@@ -132,20 +152,6 @@ export function layoutMetadata(lang) {
 		},
 		description,
 		alternates: alternates(lang, 'home'),
-		openGraph: {
-			type: 'website',
-			locale: OG_LOCALES[lang],
-			url: langPath(lang, 'home'),
-			siteName: 'AS-WebDev',
-			title,
-			description,
-			images: [{url: '/img/og.png', width: 1200, height: 630, alt: 'AS-WebDev — Alexandre Saudemont'}],
-		},
-		twitter: {
-			card: 'summary_large_image',
-			title,
-			description,
-			images: ['/img/og.png'],
-		},
+		...shareMetadata({title, description, url: langPath(lang, 'home'), lang}),
 	};
 }

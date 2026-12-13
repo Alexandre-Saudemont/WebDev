@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useMemo } from 'react';
+import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import './ContactForm.css';
 
@@ -40,9 +40,9 @@ export default function ContactForm() {
     return Array.isArray(data) ? data : [];
   };
 
-  const projectTypes = useMemo(() => asArray('contact.form.qualify.projectTypeOptions'), [t]);
-  const budgets = useMemo(() => asArray('contact.form.qualify.budgetOptions'), [t]);
-  const timelines = useMemo(() => asArray('contact.form.qualify.timelineOptions'), [t]);
+  const projectTypes = asArray('contact.form.qualify.projectTypeOptions');
+  const budgets = asArray('contact.form.qualify.budgetOptions');
+  const timelines = asArray('contact.form.qualify.timelineOptions');
 
   const handleSubmit = async (e) => {
     e.preventDefault();

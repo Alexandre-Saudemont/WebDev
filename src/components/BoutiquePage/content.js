@@ -229,3 +229,12 @@ export const finalCta = {
 	text: 'Décrivez votre activité et vos produits : je vous réponds sous 24 h avec le thème qui vous correspond.',
 	button: 'Demander ma boutique',
 };
+
+// Affiché seulement quand le visiteur arrive par un lien partenaire (?ref=…)
+export const partnerOffer = {
+	title: (partner) => `Offre partenaire de ${partner}`,
+	text: (percent) =>
+		`-${percent} % sur la création de votre boutique, appliqués sur votre devis. L’offre sera mentionnée automatiquement dans votre demande.`,
+	conditions: (until) =>
+		`Offre valable${until ? ` jusqu’au ${until}` : ''} pour une première boutique, non cumulable avec une autre remise.`,
+};

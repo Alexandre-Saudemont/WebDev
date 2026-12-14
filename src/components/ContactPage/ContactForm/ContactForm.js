@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
+import { usePartnerOffer } from '@/lib/partners';
 import './ContactForm.css';
 
 const FORMSPREE_ENDPOINT = 'https://formspree.io/f/myzbrkkl';
@@ -29,6 +30,7 @@ export default function ContactForm() {
   const { t } = useTranslation();
   const [status, setStatus] = useState('idle');
   const [formReady, setFormReady] = useState(false);
+  const partnerOffer = usePartnerOffer();
 
   useEffect(() => {
     const timer = setTimeout(() => setFormReady(true), 2000);
@@ -124,6 +126,20 @@ export default function ContactForm() {
           required
         />
       </label>
+
+      {partnerOffer && (
+        <p className="cf-partner" data-testid="partner-offer">
+          <input
+            type="hidden"
+            name="partenaire"
+            value={`${partnerOffer.partner} (-${partnerOffer.discountPercent} %, lien ${partnerOffer.ref})`}
+          />
+          {t('contact.form.partnerOffer', {
+            percent: partnerOffer.discountPercent,
+            partner: partnerOffer.partner,
+          })}
+        </p>
+      )}
 
       {/* honeypot */}
       <input type="text" name="website" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" />

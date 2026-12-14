@@ -3,6 +3,7 @@ import Link from '@/components/LocaleLink';
 import BrowserFrame from '@/components/BrowserFrame/BrowserFrame';
 import PhoneFrame from '@/components/PhoneFrame/PhoneFrame';
 import {ArrowRight, BellRing, Check, CreditCard, ExternalLink, Globe, Package, ShieldCheck, Smartphone} from 'lucide-react';
+import PartnerBanner from './PartnerBanner';
 import ThemeShowcase from './ThemeShowcase';
 import {comparison, faq, finalCta, hero, included, pricing, process, themes} from './content';
 import './BoutiquePage.css';
@@ -52,6 +53,7 @@ export default function BoutiquePage() {
 					<p data-reveal className='be-price-line'>
 						{hero.priceLine}
 					</p>
+					<PartnerBanner />
 					<div data-reveal className='be-hero-ctas'>
 						<Link href='/contact' className='btn-primary'>
 							{hero.primaryCta}
@@ -197,6 +199,9 @@ export default function BoutiquePage() {
 			{/* Tarifs */}
 			<section className='be-section' id='tarifs'>
 				<SectionHead label={pricing.label} title={pricing.title} />
+				<div className='be-partner-wrap'>
+					<PartnerBanner />
+				</div>
 				<div className='be-plans'>
 					{pricing.plans.map((plan) => (
 						<div

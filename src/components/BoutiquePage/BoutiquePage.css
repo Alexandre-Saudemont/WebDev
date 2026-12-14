@@ -51,8 +51,18 @@
 	line-height: 1.5;
 }
 
+.be-partner p {
+	margin: 0;
+}
+
 .be-partner strong {
 	color: var(--text);
+}
+
+.be-partner .be-partner-conditions {
+	margin-top: 6px;
+	color: var(--text-muted);
+	font-size: 13px;
 }
 
 .be-partner-icon {

@@ -7,17 +7,31 @@ import {useEffect, useSyncExternalStore} from 'react';
 // boutique seulement (pas sur l'abonnement mensuel).
 //
 // Pour retirer un partenaire, supprimez sa ligne : un code inconnu est ignoré.
+// `validUntil` (AAAA-MM-JJ, inclus) : passé ce jour, le code est ignoré tout
+// seul. Pour prolonger l'offre, changez la date.
 export const PARTNER_CODES = {
-	MELODY: {partner: 'Melody', discountPercent: 10},
+	MELODY: {partner: 'Melody', discountPercent: 10, validUntil: '2027-03-31'},
 };
 
 const STORAGE_KEY = 'asw-partner-code';
+
+function isExpired({validUntil}) {
+	return Boolean(validUntil) && new Date().toISOString().slice(0, 10) > validUntil;
+}
 
 function knownCode(raw) {
 	const code = String(raw || '')
 		.trim()
 		.toUpperCase();
-	return Object.hasOwn(PARTNER_CODES, code) ? code : null;
+	if (!Object.hasOwn(PARTNER_CODES, code)) return null;
+	return isExpired(PARTNER_CODES[code]) ? null : code;
+}
+
+/** « 31 mars 2027 » à partir de « 2027-03-31 ». */
+export function formatValidUntil(validUntil) {
+	return new Intl.DateTimeFormat('fr-FR', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'}).format(
+		new Date(`${validUntil}T00:00:00Z`),
+	);
 }
 
 // Le code vient de l'adresse, sinon de la visite en cours : il survit ainsi au

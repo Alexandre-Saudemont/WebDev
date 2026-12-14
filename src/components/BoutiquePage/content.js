@@ -235,4 +235,6 @@ export const partnerOffer = {
 	title: (code) => `Code ${code} activé`,
 	text: (percent, partner) =>
 		`-${percent} % sur la création de votre boutique, de la part de ${partner}. Le code sera joint automatiquement à votre demande.`,
+	conditions: (until) =>
+		`Offre valable${until ? ` jusqu’au ${until}` : ''} pour une première boutique, non cumulable avec une autre remise.`,
 };

@@ -497,7 +497,7 @@
 			"securityError": "检测到安全错误，请稍后重试。",
 			"validating": "验证中...",
 			"securityIndicator": "防机器人保护已启用 - 您的消息是安全的",
-			"partnerCode": "已使用优惠码 {{code}}：网店建设费用享 {{percent}}% 折扣，由 {{partner}} 推荐。"
+			"partnerOffer": "{{partner}} 合作优惠：网店建设费用享 {{percent}}% 折扣，将在报价中体现。"
 		},
 		"info": {
 			"title": "联系信息",

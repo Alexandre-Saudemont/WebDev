@@ -35,7 +35,7 @@
 	margin: 0 0 30px;
 }
 
-/* Remise partenaire (?code=…) */
+/* Remise partenaire (?ref=…) */
 .be-partner {
 	display: flex;
 	align-items: flex-start;

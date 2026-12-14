@@ -497,7 +497,7 @@
 			"securityError": "Erreur de sécurité détectée. Veuillez réessayer dans quelques instants.",
 			"validating": "Validation en cours...",
 			"securityIndicator": "Protection anti-bot active - Votre message est sécurisé",
-			"partnerCode": "Code {{code}} appliqué : -{{percent}} % sur la création de votre boutique, de la part de {{partner}}."
+			"partnerOffer": "Offre partenaire de {{partner}} : -{{percent}} % sur la création de votre boutique, appliqués sur votre devis."
 		},
 		"info": {
 			"title": "Informations de contact",

@@ -229,3 +229,10 @@ export const finalCta = {
 	text: 'Décrivez votre activité et vos produits : je vous réponds sous 24 h avec le thème qui vous correspond.',
 	button: 'Demander ma boutique',
 };
+
+// Affiché seulement quand le visiteur arrive avec un code partenaire (?code=…)
+export const partnerOffer = {
+	title: (code) => `Code ${code} activé`,
+	text: (percent, partner) =>
+		`-${percent} % sur la création de votre boutique, de la part de ${partner}. Le code sera joint automatiquement à votre demande.`,
+};

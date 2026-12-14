@@ -496,7 +496,8 @@
 			"connectionError": "Erreur de connexion",
 			"securityError": "Erreur de sécurité détectée. Veuillez réessayer dans quelques instants.",
 			"validating": "Validation en cours...",
-			"securityIndicator": "Protection anti-bot active - Votre message est sécurisé"
+			"securityIndicator": "Protection anti-bot active - Votre message est sécurisé",
+			"partnerCode": "Code {{code}} appliqué : -{{percent}} % sur la création de votre boutique, de la part de {{partner}}."
 		},
 		"info": {
 			"title": "Informations de contact",

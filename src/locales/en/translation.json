@@ -496,7 +496,8 @@
 			"connectionError": "Connection error",
 			"securityError": "Security error detected. Please try again shortly.",
 			"validating": "Validating...",
-			"securityIndicator": "Anti-bot protection active - Your message is secured"
+			"securityIndicator": "Anti-bot protection active - Your message is secured",
+			"partnerCode": "Code {{code}} applied: {{percent}}% off the creation of your online store, courtesy of {{partner}}."
 		},
 		"info": {
 			"title": "Contact Information",

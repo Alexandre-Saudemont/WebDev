@@ -64,6 +64,10 @@ export default function ServicesPreview() {
           ))}
         </div>
 
+        <div data-reveal className="sp-express">
+          <Link href="/boutique-en-ligne">{t('services.express.banner')} →</Link>
+        </div>
+
         <div data-reveal className="sp-footer">
           <p className="sp-payment-note">{t('services.paymentNote')}</p>
           <Link href="/services" className="sp-link">

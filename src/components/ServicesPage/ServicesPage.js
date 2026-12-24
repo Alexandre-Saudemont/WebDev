@@ -30,6 +30,10 @@ export default function ServicesPage() {
   return (
     <div className="sv-page">
       <ServicesHeader />
+      {/* Visible avant les cartes : le bloc détaillé plus bas demande de défiler */}
+      <div data-reveal className="sv-express-strip">
+        <Link href="/boutique-en-ligne">{t('services.express.banner')} →</Link>
+      </div>
       <ServicesGrid services={services} />
 
       <p data-reveal className="sv-payment-note">{t('services.paymentNote')}</p>

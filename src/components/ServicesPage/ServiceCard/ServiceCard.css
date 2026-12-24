@@ -160,6 +160,18 @@
   margin-top: 2px;
 }
 
+/* Renvoi vers l'offre packagée, sous le bouton de la carte E-commerce */
+.sv-card-hint {
+  display: block;
+  margin-top: 12px;
+  color: var(--green);
+  font-size: 12.5px;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.sv-card-hint:hover { text-decoration: underline; }
+
 /* CTA */
 .sv-card-cta {
   display: block;

@@ -160,6 +160,27 @@
   .sv-process-item { grid-template-columns: 50px 1fr; }
 }
 
+/* Accroche courte sous l'introduction */
+.sv-express-strip {
+  padding: 0 20px;
+  text-align: center;
+}
+
+.sv-express-strip a {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid rgba(0,230,118,.35);
+  border-radius: 999px;
+  background: rgba(0,230,118,.08);
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  transition: background .2s;
+}
+
+.sv-express-strip a:hover { background: rgba(0,230,118,.14); }
+
 /* Bandeau Boutique Express */
 .sv-express {
   max-width: 1128px;

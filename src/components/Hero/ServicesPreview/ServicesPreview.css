@@ -103,6 +103,23 @@
   font-weight: 500;
 }
 
+.sp-express {
+  margin-top: 24px;
+  padding: 18px 22px;
+  text-align: center;
+  border: 1px solid rgba(0,230,118,.25);
+  border-radius: 16px;
+  background: rgba(0,230,118,.07);
+}
+
+.sp-express a {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--green);
+}
+
+.sp-express a:hover { text-decoration: underline; }
+
 .sp-footer {
   text-align: center;
   margin-top: 36px;

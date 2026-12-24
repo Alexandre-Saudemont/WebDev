@@ -35,9 +35,16 @@ export default function ServiceCard({ service, index }) {
           </li>
         ))}
       </ul>
-      <Link href="/contact" className={`sv-card-cta ${isPopular ? 'sv-card-cta--primary' : 'sv-card-cta--outline'}`}>
-        {service.cta}
-      </Link>
+      <div>
+        <Link href="/contact" className={`sv-card-cta ${isPopular ? 'sv-card-cta--primary' : 'sv-card-cta--outline'}`}>
+          {service.cta}
+        </Link>
+        {index === 2 && (
+          <Link href="/boutique-en-ligne" className="sv-card-hint">
+            {t('services.express.cardHint')} →
+          </Link>
+        )}
+      </div>
     </div>
   );
 }
